@@ -9,9 +9,9 @@
         <relativePath/>
     </parent>
     <groupId>com.example</groupId>
-    <artifactId>bootshpo</artifactId>
+    <artifactId>bootshop</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>bootshpo</name>
+    <name>bootshop</name>
     <description>Demo project for Spring Boot</description>
     <url/>
     <licenses>
